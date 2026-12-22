@@ -59,7 +59,7 @@ export function makeLesson(id: Id) {
         hist +
         ' 세 장씩 묶는 ' +
         stats.totalSplits +
-        '가지 방법 중 두 모둠 모두 한 사람으로 의견이 모이는 배치는 ' +
+        '가지 방법 중 각 모둠에서 같은 이름이 세 번 나오는 배치는 ' +
         stats.unanimousSplits +
         '가지예요.',
       note:
@@ -74,7 +74,7 @@ export function makeLesson(id: Id) {
       headline: '다른 세 장의 첫인물은 누구일까요?',
     },
     art: {
-      statement: '이번 주 가장 많이 먼저 언급된 작가가 4주간 가장 많이 등장했다.',
+      statement: '이번 주 첫 언급이 가장 많은 작가가 최근 4주간에도 가장 자주 등장했다.',
       corrected: '이번 주 첫 언급은 백남준이, 4주간 전체 언급은 이우환이 가장 많았다.',
       reason:
         '첫 번째로 나온 이름을 세는 것과 순서에 상관없이 이름이 나온 모든 답변을 세는 것은 달라요.',
@@ -91,12 +91,12 @@ export function makeLesson(id: Id) {
       evidence: ['이번 주 첫 언급만', '첫 언급과 4주 전체 언급'],
       error: '두 기간을 비교하려면 4주 전체 답변에 이름이 나온 횟수도 살펴보세요.',
       key: 1,
-      finding: '처음 언급한 작가와 4주간 언급한 작가',
+      finding: '이번 주 첫 언급과 4주간 전체 언급은 어떻게 다를까요?',
       headline: '다른 세 곳도 같은 이름을 먼저 말했을까요?',
     },
     animals: {
       statement: '뉴스펭귄을 인용한 세 AI는 모두 같은 기사를 참고했다.',
-      corrected: '세 AI가 같은 매체를 인용했지만, 인용한 기사 주소는 서로 달랐다.',
+      corrected: '세 AI가 같은 매체를 인용했고 기사 주소는 서로 달랐다.',
       reason:
         '매체 이름이 같아도 기사 주소가 다를 수 있어요. 인용 목록만 보고 첫 동물을 선택한 이유까지 알 수는 없어요.',
       insight:
@@ -161,6 +161,14 @@ export function countBy(rows: Answer[]) {
 }
 export function groupText(lesson: Lesson, group: Group) {
   const cards = lesson.groups[group === 'A' ? 0 : 1];
+  if (lesson.id === 'animals') {
+    const cited = cards.every((card) => lesson.citations.some((item) => item.model === card.model));
+    return [
+      ['내가 본 세 곳 모두', 'AI 여섯 곳 모두'],
+      [cited ? '뉴스펭귄의' : '뉴스펭귄을'],
+      cited ? ['기사를 인용했다', '같은 기사를 인용했다'] : ['인용하지 않았다', '읽어 보지 않았다'],
+    ];
+  }
   const top = countBy(cards);
   const first = top[0][0];
   const obj = first + ((first.charCodeAt(first.length - 1) - 44032) % 28 === 0 ? '를' : '을');

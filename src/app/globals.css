@@ -332,6 +332,15 @@ a,
   color: #202938;
   letter-spacing: -0.051em;
 }
+.sourceTag {
+  color: #216054;
+  font-size: clamp(12px, 1.3vw, 14px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.smallCard .sourceTag {
+  font-size: 12px;
+}
 .answerName.long {
   font-size: 20px;
 }

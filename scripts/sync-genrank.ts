@@ -5,7 +5,7 @@ import { setTimeout as sleep } from 'node:timers/promises';
 import { pathToFileURL } from 'node:url';
 import { loadEnvConfig } from '@next/env';
 import { z } from 'zod';
-import { safeCitationUrl, type LessonData } from '../src/lib/detectors';
+import { detect, safeCitationUrl, type LessonData } from '../src/lib/detectors';
 
 const fixedWeek = '2026-12-20';
 const targets = [
@@ -335,6 +335,28 @@ async function collect(root: string, args: string[]): Promise<number> {
     }
     const serialized = `${JSON.stringify(candidates, null, 2)}\n`;
     if (key && serialized.includes(key)) throw new SyncError('후보를 안전하게 저장할 수 없습니다.');
+    // Only derived counts go to CI logs. The artifact retains the evidence for review.
+    for (const candidate of candidates) {
+      const report = detect(candidate);
+      const counts = Object.values(report.counts)
+        .sort((a, b) => b - a)
+        .join(' 대 ');
+      const reversal = candidate.rates.length
+        ? report.reversal
+          ? '다름'
+          : '차이 미확인'
+        : '자료 부족';
+      console.log(
+        [
+          candidate.id,
+          candidate.week,
+          '첫 언급 ' + counts,
+          '각 모둠 첫 이름 일치 ' + report.unanimousSplits + '/' + report.totalSplits + '개 조합',
+          '이번 주 첫 언급과 4주 언급률 선두 ' + reversal,
+          '세 곳 이상이 인용한 동일 URL ' + report.sharedUrls.length + '개',
+        ].join(' · '),
+      );
+    }
     await writeFile(temporary, serialized, { flag: 'wx', encoding: 'utf8' });
     await rename(temporary, output);
     return candidates.length;

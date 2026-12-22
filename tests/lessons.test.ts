@@ -123,6 +123,14 @@ describe('published lessons', () => {
 });
 
 describe('draft and correction', () => {
+  it('keeps both animal drafts focused on the evidence in the citation list', () => {
+    const lesson = makeLesson('animals');
+    expect(getDraft(lesson, 'A', 0, 0)).toBe('내가 본 세 곳 모두 뉴스펭귄의 기사를 인용했다.');
+    expect(getDraft(lesson, 'B', 0, 0)).toBe('내가 본 세 곳 모두 뉴스펭귄을 인용하지 않았다.');
+    expect(getDraft(lesson, 'A', 0, 1)).toContain('같은 기사');
+    expect(getDraft(lesson, 'B', 0, 1)).toContain('읽어 보지 않았다');
+  });
+
   it('builds the first historical draft using the selected group and statement options', () => {
     const lesson = makeLesson('historical');
     const a = getDraft(lesson, 'A', 0, 0);
@@ -142,6 +150,9 @@ describe('draft and correction', () => {
       const exercise = correction(lesson, group);
 
       expect(exercise.keys).toEqual(keys);
+      const corrected =
+        [exercise.start, ...exercise.parts.map((options, i) => options[keys[i]])].join(' ') + '.';
+      expect(corrected).toBe(lesson.corrected);
       expect(lesson.key).toBe(evidence);
       expect(check(lesson, group, keys, evidence)).toEqual({ wrong: -1, hint: '' });
 

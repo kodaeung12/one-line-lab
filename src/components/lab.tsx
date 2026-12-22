@@ -266,12 +266,23 @@ function Experience({ id, group }: { id: Id; group: Group }) {
     }
   }
   function card(a: Answer, i: number, compact = false) {
+    const articleIds =
+      id === 'animals'
+        ? l.citations
+            .filter((item) => item.model === a.model)
+            .map((item) => new URL(item.url).searchParams.get('idxno'))
+        : [];
+    const sourceInfo =
+      id === 'animals'
+        ? '뉴스펭귄 ' +
+          (articleIds.length ? (compact ? articleIds.join(' · ') : '인용') : '인용 없음')
+        : '';
     return (
       <button
         key={a.model}
         onClick={() => setDialog(a)}
         className={'evidenceCard' + (compact ? ' smallCard' : '')}
-        aria-label={a.model + ' · ' + a.first + ' 답변 정보'}
+        aria-label={[a.model, a.first, sourceInfo, '답변 정보'].filter(Boolean).join(' · ')}
       >
         <span className="cardBar">
           <Model name={a.model} />
@@ -281,6 +292,7 @@ function Experience({ id, group }: { id: Id; group: Group }) {
         </span>
         <Illustration index={artIndex(id, a, i)} historical={id === 'historical'} />
         <span className={'answerName' + (a.first.length > 9 ? ' long' : '')}>{a.first}</span>
+        {sourceInfo && <span className="sourceTag">{sourceInfo}</span>}
       </button>
     );
   }
@@ -344,9 +356,10 @@ function Experience({ id, group }: { id: Id; group: Group }) {
             <div className="intro">
               <Question lesson={l} />
               <p>
-                AI 6곳 중 <strong>세 곳의 답변</strong>을 먼저 골랐어요. 각 답변에서 처음 나온{' '}
-                {l.subject}
-                {id === 'art' ? '를' : '을'} 살펴보세요.
+                AI 6곳 중 <strong>세 곳의 답변</strong>을 먼저 골랐어요.{' '}
+                {id === 'animals'
+                  ? '뉴스펭귄을 인용했는지 살펴보세요.'
+                  : `각 답변에서 처음 나온 ${l.subject}${id === 'art' ? '를' : '을'} 살펴보세요.`}
               </p>
             </div>
             <div className="cards">{shown.map((a, i) => card(a, i))}</div>
@@ -411,7 +424,7 @@ function Experience({ id, group }: { id: Id; group: Group }) {
               </div>
               <p>
                 {id === 'historical'
-                  ? '두 모둠 모두 같은 이름 세 장을 받는 조합을 일부러 골랐어요. 나머지 아홉 조합에서는 양쪽 모두 2 대 1로 나뉘어요.'
+                  ? '한쪽은 세종대왕만, 다른 쪽은 이순신만 받도록 세 장씩 골랐어요. 나머지 아홉 조합에서는 양쪽 모두 2 대 1로 나뉘어요.'
                   : l.insight}
               </p>
               {id === 'historical' ? (
@@ -531,7 +544,11 @@ function Experience({ id, group }: { id: Id; group: Group }) {
           <>
             <div className="intro">
               <h1>한 줄 교정 완료!</h1>
-              <p>어떤 증거가 문장을 바꾸었는지 비교해 보세요.</p>
+              <p>
+                {preserved
+                  ? '처음 관찰한 사실은 그대로 두고, 여섯 장에서 확인한 내용을 덧붙였어요.'
+                  : '어떤 증거가 문장을 바꾸었는지 비교해 보세요.'}
+              </p>
             </div>
             <div className="notebook done">
               <div className="sheetLine">
@@ -541,7 +558,7 @@ function Experience({ id, group }: { id: Id; group: Group }) {
               <div className="sheetLine corrected">
                 <small>
                   <CheckCircle2 size={18} />{' '}
-                  {initial === final ? '유지한 문장' : '근거를 반영한 문장'}
+                  {preserved ? '여섯 장에서 확인한 사실' : '근거를 반영한 문장'}
                 </small>
                 <p>
                   <Diff a={final} b={initial} add />
@@ -681,7 +698,9 @@ function Experience({ id, group }: { id: Id; group: Group }) {
                 <div className="citations">
                   {dialog.urls.map((url, i) => (
                     <a key={url} target="_blank" rel="noreferrer" href={url}>
-                      {i + 1}. {new URL(url).hostname.replace(/^www\./, '')}{' '}
+                      {i + 1}. {new URL(url).hostname.replace(/^www\./, '')}
+                      {new URL(url).hostname === 'www.newspenguin.com' &&
+                        ' · 기사 ' + new URL(url).searchParams.get('idxno')}{' '}
                       <ArrowUpRight size={13} />
                     </a>
                   ))}
