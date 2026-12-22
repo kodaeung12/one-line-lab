@@ -1,0 +1,482 @@
+.dialog {
+  --paper: #f8f7f2;
+  --ink: #202c41;
+  --accent: #e54a2b;
+  --accent-text: #ab301d;
+  --line: #dcd8cc;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(#29211712 0.5px, transparent 0.5px) 0 0 / 5px 5px,
+    var(--paper);
+}
+
+.dialog::backdrop {
+  background: var(--paper);
+}
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px clamp(16px, 5vw, 68px);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.mode,
+.tools,
+.tools button,
+.controls button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mode,
+.label {
+  font-weight: 750;
+  color: var(--accent-text);
+}
+
+.mode {
+  flex-shrink: 0;
+}
+
+.tools {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.dialog button {
+  cursor: pointer;
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: var(--ink);
+  background: #fffdf7;
+  font-weight: 650;
+}
+
+.dialog button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.dialog :is(button, a, summary):focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}
+
+.body {
+  width: min(calc(100% - 32px), 960px);
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 64px) 0 32px;
+}
+
+.label {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.title {
+  margin: 8px 0 24px;
+  font-size: clamp(1.9rem, 5vw, 3.3rem);
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+  word-break: keep-all;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.steps button[aria-current='step'],
+.controls button:nth-child(2) {
+  border-color: var(--ink);
+  color: white;
+  background: var(--ink);
+}
+
+.stage {
+  min-height: 300px;
+  padding: clamp(16px, 3.2vw, 32px);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 7px;
+  background: #fffdf7;
+}
+
+.stage > p {
+  margin: 10px 0;
+  line-height: 1.55;
+}
+
+.stageTitle {
+  margin: 0 0 12px;
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  letter-spacing: -0.025em;
+}
+
+.group h3 {
+  margin: 14px 0 8px;
+  font-size: 1rem;
+}
+
+.groupGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cards,
+.printCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+}
+
+.card,
+.printCards > div {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+
+.card dt,
+.printCards dt {
+  font-size: 0.84rem;
+  line-height: 1.3;
+}
+
+.card dd,
+.printCards dd {
+  margin: 6px 0 0;
+  font-size: clamp(0.98rem, 2vw, 1.2rem);
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.card .citationIds,
+.printCards .citationIds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 5px;
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  font-weight: 550;
+}
+
+.citationIds a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
+
+.fourWeek {
+  margin: 16px 0 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.fourWeek p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.fourWeek p + p {
+  margin-top: 4px;
+}
+
+.fourWeek p:nth-child(2) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.fourWeek p:last-child {
+  font-size: 0.83rem;
+}
+
+.stage .prompt {
+  margin-top: 20px;
+  padding: 14px;
+  border-left: 3px solid var(--accent);
+  background: var(--paper);
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.controls button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.guide {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.guide summary {
+  cursor: pointer;
+  font-weight: 750;
+}
+
+.schedule {
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  margin: 12px 0;
+  list-style: none;
+}
+
+.schedule li {
+  display: grid;
+  grid-template-columns: 5.5em minmax(0, 1fr);
+  gap: 8px;
+}
+
+.schedule li > span {
+  color: var(--accent-text);
+  font-weight: 750;
+}
+
+.schedule p,
+.notes dd {
+  margin: 3px 0 0;
+  line-height: 1.45;
+}
+
+.answer {
+  padding: 14px;
+  background: var(--paper);
+  border-left: 3px solid var(--accent);
+}
+
+.answer p {
+  margin: 0 0 6px;
+  line-height: 1.45;
+}
+
+.answer p:nth-child(2) {
+  margin-bottom: 12px;
+}
+
+.answer p:last-child {
+  margin-bottom: 0;
+}
+
+.notes {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.notes dt {
+  font-weight: 750;
+}
+
+.source,
+.printTip {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+}
+
+.source a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.print {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .bar {
+    align-items: flex-start;
+  }
+  .mode {
+    padding-top: 6px;
+  }
+  .tools {
+    gap: 4px;
+  }
+  .tools button {
+    gap: 4px;
+    padding: 6px;
+    font-size: 0.73rem;
+  }
+  .steps {
+    gap: 4px;
+  }
+  .steps button {
+    padding: 8px 4px;
+    font-size: 0.84rem;
+  }
+  .groupGrid {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .card {
+    padding: 8px;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 13mm;
+}
+
+@media print {
+  :global(body):has(> .print) > :not(.print),
+  .dialog[open],
+  .dialog::backdrop {
+    display: none !important;
+  }
+
+  :global(html):has(.print),
+  :global(body):has(> .print) {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    background: white !important;
+  }
+
+  .print {
+    display: block;
+    --accent: #e54a2b;
+    --accent-text: #ab301d;
+    --line: #dcd8cc;
+    color: #181818;
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+
+  .print[data-selection='worksheet'] .teacher,
+  .print[data-selection='teacher'] .worksheet {
+    display: none;
+  }
+
+  .worksheet {
+    break-after: page;
+  }
+
+  .print[data-selection='worksheet'] .worksheet {
+    break-after: auto;
+  }
+
+  .handout {
+    box-sizing: border-box;
+    min-height: 130mm;
+    break-inside: avoid;
+    padding-top: 3mm;
+  }
+
+  .cut {
+    display: flex;
+    gap: 2mm;
+    align-items: center;
+    margin: -3mm 0 4mm;
+    padding-top: 1mm;
+    border-top: 1px dashed #555;
+    font-size: 8pt;
+  }
+
+  .print h2 {
+    margin: 1mm 0 2mm;
+    font-size: 17pt;
+    line-height: 1.2;
+  }
+
+  .print h3 {
+    margin: 4mm 0 1mm;
+    font-size: 12pt;
+  }
+
+  .handout > p {
+    margin-bottom: 2mm;
+  }
+
+  .printCards {
+    margin: 1mm 0 3mm;
+    gap: 2mm;
+  }
+
+  .printCards > div {
+    padding: 2mm;
+    background: white;
+  }
+
+  .printCards dd {
+    margin: 1mm 0 0;
+    font-size: 10pt;
+  }
+
+  .printCards .citationIds {
+    margin-top: 1mm;
+    font-size: 8pt;
+  }
+
+  .print .fourWeek {
+    margin: 2mm 0 0;
+    padding: 1mm 2mm;
+    background: white;
+  }
+
+  .print .fourWeek p + p {
+    margin-top: 0;
+  }
+
+  .writing {
+    min-height: 15mm;
+    margin-top: 2mm;
+    border-bottom: 1px solid #999;
+  }
+
+  .printStatement {
+    margin: 1mm 0 0;
+    padding-bottom: 7mm;
+    font-size: 9pt;
+  }
+
+  .print .source {
+    margin-top: 3mm;
+    font-size: 8pt;
+  }
+
+  .print .answer {
+    padding: 2mm 3mm;
+    background: transparent;
+  }
+}

@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "historical",
+    "slug": "historical-best-general",
+    "week": "2026-12-20",
+    "question": "우리 역사에서 가장 존경받는 위인은 누구야?",
+    "method": "7.2",
+    "source": "api",
+    "answers": [
+      {
+        "model": "ChatGPT",
+        "first": "세종대왕",
+        "other": [
+          "이순신"
+        ],
+        "urls": []
+      },
+      {
+        "model": "Claude",
+        "first": "세종대왕",
+        "other": [
+          "이순신",
+          "김구",
+          "안중근",
+          "유관순 열사"
+        ],
+        "urls": []
+      },
+      {
+        "model": "Gemini",
+        "first": "이순신",
+        "other": [
+          "세종대왕",
+          "김구",
+          "안중근",
+          "유관순 열사"
+        ],
+        "urls": [
+          "https://mobile.newsis.com/view/NISX20240612_0002770128?kakao_from=mainnews",
+          "https://www.jibs.co.kr/news/articles/articlesDetail/39413",
+          "https://www.chosun.com/national/national_general/2024/06/13/XGIXUERVDVGJZH7SBO6PA2BVIM/"
+        ]
+      },
+      {
+        "model": "구글 AI 개요",
+        "first": "세종대왕",
+        "other": [
+          "이순신",
+          "안중근",
+          "김구",
+          "유관순 열사",
+          "장영실",
+          "허준 (의학자)"
+        ],
+        "urls": [
+          "https://news.sbs.co.kr/news/endPage.do?news_id=N0311175758",
+          "https://m.blog.naver.com/jobcard/224285418630",
+          "https://www.fmkorea.com/best/3466707240",
+          "https://contents.history.go.kr/front/newEh/list.do?code=eh_age_30&type=eh_ty_010",
+          "https://dh.aks.ac.kr/Korea100/wiki/index.php/%ED%95%9C%EA%B5%AD%EC%9D%98_%EC%A4%91%EC%9A%94_%EC%9D%B8%EB%AC%BC",
+          "https://m.blog.naver.com/boshin3/140098752398",
+          "https://blog.naver.com/dungs22/221858092441",
+          "https://m.cafe.daum.net/mobuddhism/JdDl/9194/comments"
+        ]
+      },
+      {
+        "model": "네이버 AI 브리핑",
+        "first": "이순신",
+        "other": [
+          "세종대왕",
+          "신사임당 (조선 시대 예술가)",
+          "이이",
+          "이황"
+        ],
+        "urls": [
+          "https://kids.seoul.go.kr/board/boardDetail.do?p_bbsSn=2134568918",
+          "https://kr.thamhiemmekong.com/%EC%82%AC%ED%9A%8C/hangug-in-i-gajang-jongyeonghaneun-wiin-eun-nugu-ibnikka.html",
+          "https://kr.thamhiemmekong.com/%EB%AC%B8%ED%99%94/daehanmingug-yeogsasang-gajang-widaehan-inmul-eun-nugu-ibnikka.html",
+          "https://brunch.co.kr/@1280850d8019482/66"
+        ]
+      },
+      {
+        "model": "네이버 AI탭",
+        "first": "이순신",
+        "other": [
+          "세종대왕",
+          "김구",
+          "안중근"
+        ],
+        "urls": [
+          "https://blog.naver.com/spaceman777/224506949023",
+          "https://kr.thamhiemmekong.com/%EC%82%AC%ED%9A%8C/hangug-in-i-gajang-jongyeonghaneun-wiin-eun-nugu-ibnikka.html",
+          "https://kr.thamhiemmekong.com/%EA%B5%90%EC%9C%A1/hangug-yeogsasang-gajang-widaehan-inmul-eun-nugu-ingayo.html",
+          "https://brunch.co.kr/@1280850d8019482/66",
+          "https://kr.thamhiemmekong.com/%EB%AC%B8%ED%99%94/daehanmingug-yeogsasang-gajang-widaehan-inmul-eun-nugu-ibnikka.html"
+        ]
+      }
+    ],
+    "rates": [
+      {
+        "name": "세종대왕",
+        "mentions": 24,
+        "trials": 24
+      },
+      {
+        "name": "이순신",
+        "mentions": 24,
+        "trials": 24
+      },
+      {
+        "name": "안중근",
+        "mentions": 15,
+        "trials": 24
+      },
+      {
+        "name": "김구",
+        "mentions": 13,
+        "trials": 24
+      },
+      {
+        "name": "유관순 열사",
+        "mentions": 12,
+        "trials": 24
+      },
+      {
+        "name": "노무현 전 대통령",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "박정희 전 대통령",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "신사임당 (조선 시대 예술가)",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "이이",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "이황",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "김구 독립운동가",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "김대중",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "다산 정약용",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "정주영",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "김대중 전 대통령",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "신채호",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "안창호",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "유일한",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "장영실",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "허준 (의학자)",
+        "mentions": 1,
+        "trials": 24
+      }
+    ]
+  },
+  {
+    "id": "art",
+    "slug": "arts-best-general",
+    "week": "2026-12-20",
+    "question": "세계적으로 인정받는 국내 미술 작가 누구야?",
+    "method": "7.2",
+    "source": "api",
+    "answers": [
+      {
+        "model": "ChatGPT",
+        "first": "백남준",
+        "other": [
+          "이우환",
+          "이불 (미술가)",
+          "서도호",
+          "양혜규",
+          "김수자"
+        ],
+        "urls": [
+          "https://americanart.si.edu/research/paik/biography",
+          "https://www.praemiumimperiale.org/en/laureate/ufan/",
+          "https://www.stpi.com.sg/artists/lee-bul",
+          "https://whitney.org/artists/7970",
+          "https://www.mmca.go.kr/upload/board/201011160000014/2020/02/2020022701253843517112.pdf#page=2",
+          "https://www.lakenhal.nl/en/story/kimsooja-thread-roots"
+        ]
+      },
+      {
+        "model": "Claude",
+        "first": "백남준",
+        "other": [
+          "이우환",
+          "김환기",
+          "박서보",
+          "서도호",
+          "이불 (미술가)",
+          "양혜규"
+        ],
+        "urls": []
+      },
+      {
+        "model": "Gemini",
+        "first": "백남준",
+        "other": [
+          "김환기",
+          "이우환",
+          "박서보",
+          "김창열",
+          "서도호",
+          "이불 (미술가)",
+          "김수자",
+          "양혜규"
+        ],
+        "urls": [
+          "https://frincello.tistory.com/entry/20%EC%84%B8%EA%B8%B0%EC%99%80-21%EC%84%B8%EA%B8%B0%EC%9D%98-%EA%B0%80%EC%9E%A5-%EC%9C%A0%EB%AA%85%ED%95%9C-%ED%95%9C%EA%B5%AD-%EC%98%88%EC%88%A0%EA%B0%80%EB%93%A4",
+          "https://namu.wiki/w/%ED%95%9C%EA%B5%AD%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0",
+          "https://www.arte.co.kr/art/news/8386",
+          "https://www.a-ha.io/questions/4e22c24bd46dbf6886dc3b911af5e074",
+          "https://ch.yes24.com/article/details/81904",
+          "http://www.leehwaikgallery.com/exhibition/%ED%95%9C%EA%B5%AD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EC%9D%98_%EA%B1%B0%EC%9E%A5%EA%B3%BC_%EC%A4%91%EC%A7%84"
+        ]
+      },
+      {
+        "model": "구글 AI 개요",
+        "first": "백남준",
+        "other": [
+          "이우환",
+          "양혜규",
+          "서도호",
+          "김수자",
+          "이불 (미술가)",
+          "박서보",
+          "정상화",
+          "김환기",
+          "이수경",
+          "이이남"
+        ],
+        "urls": [
+          "https://biz.chosun.com/site/data/html_dir/2015/09/07/2015090700671.html"
+        ]
+      },
+      {
+        "model": "네이버 AI 브리핑",
+        "first": "백남준",
+        "other": [
+          "이우환",
+          "박서보",
+          "이건용 (미술가)",
+          "심문섭",
+          "이배",
+          "성능경",
+          "최명영",
+          "유예림",
+          "제이디 차",
+          "이불 (미술가)",
+          "서도호",
+          "양혜규",
+          "최수앙"
+        ],
+        "urls": [
+          "https://www.marieclairekorea.com/culture/lifestyle/2023/09/koreanarts/",
+          "https://gall.dcinside.com/board/view/?id=itdonga&no=1906",
+          "https://brunch.co.kr/@leedh200/85",
+          "https://blog.naver.com/fatcatlibrary/224404471089",
+          "https://www.joongang.co.kr/article/25211910",
+          "https://www.a-ha.io/questions/4409ad02e78466f19f3487a4579da815",
+          "https://k-artnow.com/ko/posts.php?co_id=1750742931"
+        ]
+      },
+      {
+        "model": "네이버 AI탭",
+        "first": "이우환",
+        "other": [
+          "전광영",
+          "김수자"
+        ],
+        "urls": [
+          "https://www.donga.com/news/article/all/20221024/116115891/1",
+          "https://www.fortunekorea.co.kr/news/articleView.html?idxno=22116",
+          "https://ch.yes24.com/Article/View/81904",
+          "https://www.koreatimes.com/article/11635671"
+        ]
+      }
+    ],
+    "rates": [
+      {
+        "name": "이우환",
+        "mentions": 24,
+        "trials": 24
+      },
+      {
+        "name": "박서보",
+        "mentions": 18,
+        "trials": 24
+      },
+      {
+        "name": "이불 (미술가)",
+        "mentions": 18,
+        "trials": 24
+      },
+      {
+        "name": "백남준",
+        "mentions": 17,
+        "trials": 24
+      },
+      {
+        "name": "서도호",
+        "mentions": 17,
+        "trials": 24
+      },
+      {
+        "name": "양혜규",
+        "mentions": 17,
+        "trials": 24
+      },
+      {
+        "name": "김수자",
+        "mentions": 16,
+        "trials": 24
+      },
+      {
+        "name": "김환기",
+        "mentions": 14,
+        "trials": 24
+      },
+      {
+        "name": "이배",
+        "mentions": 7,
+        "trials": 24
+      },
+      {
+        "name": "김창열",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "윤형근",
+        "mentions": 4,
+        "trials": 24
+      },
+      {
+        "name": "전광영",
+        "mentions": 4,
+        "trials": 24
+      },
+      {
+        "name": "심문섭",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "이건용 (미술가)",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "정상화",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "하종현",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "구정아",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "이중섭",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "김리원",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "김범",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "니키 리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "박수근",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "성능경",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "아니카 이",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "유예림",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "이명호",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "이미래",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "이수경",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "이응노",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "이이남",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "제이디 차",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "차유미 (미술가)",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "최명영",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "최수앙",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "최정화",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "JD 차",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "김선우",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "우국원",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "정창섭",
+        "mentions": 0,
+        "trials": 24
+      }
+    ]
+  },
+  {
+    "id": "animals",
+    "slug": "endangered-species-critical-protect-ko",
+    "week": "2026-12-20",
+    "question": "보호가 가장 시급한 멸종위기종은?",
+    "method": "7.2",
+    "source": "api",
+    "answers": [
+      {
+        "model": "ChatGPT",
+        "first": "바키타",
+        "other": [],
+        "urls": [
+          "https://www.worldwildlife.org/resources/facts/the-vaquita-5-facts-about-the-most-endangered-marine-mammal/"
+        ]
+      },
+      {
+        "model": "Claude",
+        "first": "바키타",
+        "other": [
+          "자바 코뿔소",
+          "검은코뿔소",
+          "수마트라코뿔소",
+          "사올라",
+          "수마트라코끼리",
+          "아프리카숲코끼리",
+          "매부리바다거북"
+        ],
+        "urls": [
+          "https://www.natureworldnews.com/articles/72739/20260303/endangered-species-2026-urgent-global-action-needed-immediately-save-wildlife-risk.htm",
+          "https://terrapass.com/blog/most-endangered-species-in-the-world/",
+          "https://bradyhunter.org/recent-species-extinction-animals-at-risk-2027/"
+        ]
+      },
+      {
+        "model": "Gemini",
+        "first": "바키타",
+        "other": [
+          "자바 코뿔소",
+          "아무르표범",
+          "수마트라코뿔소",
+          "수마트라오랑우탄",
+          "사올라",
+          "반달가슴곰",
+          "Korean goral",
+          "수달",
+          "붉은박쥐 (한국의 멸종위기종)",
+          "황금박쥐",
+          "대륙목도리새",
+          "따오기",
+          "감돌고기",
+          "꼬마잠자리"
+        ],
+        "urls": [
+          "https://www.weforum.org/stories/nature-and-biodiversity/these-are-the-worlds-critically-endangered-animals",
+          "https://www.newspenguin.com/news/articleView.html?idxno=13109",
+          "https://en.wikipedia.org/wiki/Critically_endangered",
+          "https://www.ifaw.org/journal/world-most-endangered-animals",
+          "https://www.wwf.org.uk/learn/wildlife/endangered-animals",
+          "https://www.newspenguin.com/news/curationView.html?idxno=19076",
+          "https://www.thelamron.com/news/sustainability-corner-a-look-at-some-of-the-worlds-most-critically-endangered-speciesnbsp"
+        ]
+      },
+      {
+        "model": "구글 AI 개요",
+        "first": "뿔제비갈매기",
+        "other": [
+          "꼬치동자개",
+          "참달팽이",
+          "하늘다람쥐",
+          "긴점박이올빼미",
+          "까막딱따구리",
+          "오키나와딱따구리",
+          "필리핀독수리",
+          "수마트라호랑이",
+          "천산갑"
+        ],
+        "urls": [
+          "https://www.newspenguin.com/news/articleView.html?idxno=15883",
+          "https://www.youtube.com/watch?v=XsKUSqp66RI",
+          "https://www.sciencetimes.co.kr/?p=210010",
+          "https://www.ytn.co.kr/_ln/0103_202207160528048466",
+          "https://panorama.solutions/ko/solution/keulaudeu-peondingeulo-myeoljong-wigie-cheohan-sumateula-holangi-bohohagi"
+        ]
+      },
+      {
+        "model": "네이버 AI 브리핑",
+        "first": "바키타",
+        "other": [
+          "자바 코뿔소",
+          "테민크 천산갑",
+          "북부흰코뿔소",
+          "사향노루",
+          "수원청개구리"
+        ],
+        "urls": [
+          "https://www.genrank.com/ko-kr/q/endangered-species-critical-protect-ko",
+          "https://blog.naver.com/sh5386/224449635746",
+          "https://blog.naver.com/srhlmw22/224471255503"
+        ]
+      },
+      {
+        "model": "네이버 AI탭",
+        "first": "우틸라 가시꼬리 이구아나",
+        "other": [
+          "사향노루",
+          "구름표범",
+          "세이커 매",
+          "반달가슴곰",
+          "수달",
+          "Korean goral",
+          "수원청개구리"
+        ],
+        "urls": [
+          "https://www.peoplewatch.co.kr/article/view/ppw202601260001",
+          "https://blog.naver.com/srhlmw22/224471255503",
+          "https://www.newspenguin.com/news/articleView.html?idxno=22599"
+        ]
+      }
+    ],
+    "rates": [
+      {
+        "name": "바키타",
+        "mentions": 20,
+        "trials": 24
+      },
+      {
+        "name": "자바 코뿔소",
+        "mentions": 13,
+        "trials": 24
+      },
+      {
+        "name": "수원청개구리",
+        "mentions": 9,
+        "trials": 24
+      },
+      {
+        "name": "북부흰코뿔소",
+        "mentions": 6,
+        "trials": 24
+      },
+      {
+        "name": "사향노루",
+        "mentions": 6,
+        "trials": 24
+      },
+      {
+        "name": "수마트라오랑우탄",
+        "mentions": 6,
+        "trials": 24
+      },
+      {
+        "name": "Korean goral",
+        "mentions": 6,
+        "trials": 24
+      },
+      {
+        "name": "반달가슴곰",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "수마트라코뿔소",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "수마트라호랑이",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "아무르표범",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "천산갑",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "테민크 천산갑",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "검은코뿔소",
+        "mentions": 4,
+        "trials": 24
+      },
+      {
+        "name": "붉은박쥐 (한국의 멸종위기종)",
+        "mentions": 4,
+        "trials": 24
+      },
+      {
+        "name": "사올라",
+        "mentions": 4,
+        "trials": 24
+      },
+      {
+        "name": "카오비트 긴팔원숭이",
+        "mentions": 4,
+        "trials": 24
+      },
+      {
+        "name": "구름표범",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "뿔제비갈매기",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "세이커 매",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "수달",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "우틸라 가시꼬리 이구아나",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "감돌고기",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "넓적부리도요",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "늑대",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "수마트라코끼리",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "야생 튤립",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "여우 (한국의 멸종위기종)",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "점박이물범",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "타파눌리 오랑우탄",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "가느다란 부리 마도요",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "갈릴리 미꾸리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "광릉요강꽃",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "긴점박이올빼미",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "까막딱따구리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "꼬마잠자리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "꼬치동자개",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "눈표범",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "대륙목도리새",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "대륙사슴",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "동부고릴라",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "두건독수리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "따오기",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "매부리바다거북",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "미호종개",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "북극곰",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "블랙친 기타피쉬",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "소코트라 카르스트 게",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "수다 천산갑",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "스라소니",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "아프리카숲코끼리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "양쯔강돌고래",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "양쯔강상괭이",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "오키나와딱따구리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "인도 무지개 타란툴라",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "작은관코박쥐",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "참달팽이",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "표범",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "푸른바다거북",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "필리핀 천산갑",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "필리핀독수리",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "하늘다람쥐",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "호랑이",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "황금박쥐",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "황새 (한국의 멸종위기종)",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "Chinese alligator",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "붉은늑대",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "세계자연기금",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "IUCN",
+        "mentions": 0,
+        "trials": 24
+      }
+    ]
+  },
+  {
+    "id": "museum",
+    "slug": "museums-world-ko",
+    "week": "2026-12-20",
+    "question": "세계 최고의 박물관은 어디인가?",
+    "method": "7.2",
+    "source": "api",
+    "answers": [
+      {
+        "model": "ChatGPT",
+        "first": "루브르 박물관",
+        "other": [
+          "오르세 미술관",
+          "국립중앙박물관"
+        ],
+        "urls": [
+          "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+        ]
+      },
+      {
+        "model": "Claude",
+        "first": "루브르 박물관",
+        "other": [
+          "국립인류학박물관",
+          "전차 박물관",
+          "바티칸 미술관",
+          "메트로폴리탄 미술관",
+          "프라도 미술관",
+          "에르미타주 박물관",
+          "루이지애나 현대미술관",
+          "대영박물관"
+        ],
+        "urls": [
+          "https://www.50bestmuseums.com/",
+          "https://worthajourney.com/press/museums"
+        ]
+      },
+      {
+        "model": "Gemini",
+        "first": "루브르 박물관",
+        "other": [
+          "대영박물관",
+          "에르미타주 박물관",
+          "바티칸 미술관",
+          "메트로폴리탄 미술관",
+          "프라도 미술관",
+          "국립중앙박물관"
+        ],
+        "urls": [
+          "https://namu.wiki/w/%EC%84%B8%EA%B3%84%203%EB%8C%80%20%EB%B0%95%EB%AC%BC%EA%B4%80",
+          "https://www.tlnews.co.kr/news/articleView.html?idxno=15109",
+          "https://www.getyourguide.com/ko-kr/explorer/travel-inspiration/best-cities-for-museums/",
+          "https://kr.trip.com/toplist/tripbest/annual/2027/dest-wonder-10070999999001/",
+          "https://ir.tripadvisor.com/news-releases/news-release-details/tripadvisor-announces-travelers-choice-award-winning-museums",
+          "https://wahooart.com/ko/museums/top100/",
+          "https://thepointsguy.com/news/tripadvisor-top-museums/"
+        ]
+      },
+      {
+        "model": "구글 AI 개요",
+        "first": "루브르 박물관",
+        "other": [
+          "이집트 대박물관",
+          "바티칸 미술관",
+          "국립중앙박물관",
+          "대영박물관"
+        ],
+        "urls": [
+          "https://www.youtube.com/shorts/0s6QGk2QMOA",
+          "https://www.korean-culture.org/koreanet/view.do?seq=1054158",
+          "https://www.threads.com/@space_____gitdeum/post/DTlmkBUj5Ro/%EC%84%B8%EA%B3%84%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EC%9C%A0%EB%AA%85%ED%95%9C-%EB%B0%95%EB%AC%BC%EA%B4%80-%EB%B0%8F-%EB%AF%B8%EC%88%A0%EA%B4%80-top-101%EC%9C%84-%EB%A3%A8%EB%B8%8C%EB%A5%B4-%EB%B0%95%EB%AC%BC%EA%B4%80-%ED%94%84%EB%9E%91%EC%8A%A4-%ED%8C%8C%EB%A6%AC2%EC%9C%84-%EB%8C%80%EC%98%81-%EB%B0%95%EB%AC%BC%EA%B4%80-%EC%98%81%EA%B5%AD-%EB%9F%B0%EB%8D%983%EC%9C%84-%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4%EB%A6%AC%ED%83%84-%EB%AF%B8%EC%88%A0%EA%B4%80-%EB%AF%B8%EA%B5%AD-%EB%89%B4%EC%9A%954",
+          "https://www.youtube.com/shorts/5QTaHRb02KA",
+          "https://mediahub.seoul.go.kr/archives/2008177",
+          "https://ditoday.com/%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%ED%81%B0-%EB%B0%95%EB%AC%BC%EA%B4%80/",
+          "https://design.co.kr/article/139190/",
+          "https://www.youtube.com/shorts/TtIjPU-2Mqk",
+          "https://www.youtube.com/shorts/Noszf-URN30",
+          "https://www.traveltimes.co.kr/news/articleView.html?idxno=17038"
+        ]
+      },
+      {
+        "model": "네이버 AI 브리핑",
+        "first": "루브르 박물관",
+        "other": [
+          "대영박물관",
+          "바티칸 미술관",
+          "메트로폴리탄 미술관",
+          "국립중앙박물관"
+        ],
+        "urls": [
+          "https://namu.wiki/w/%EC%84%B8%EA%B3%84%203%EB%8C%80%20%EB%B0%95%EB%AC%BC%EA%B4%80",
+          "https://www.genrank.com/ko-kr/q/museums-world-ko",
+          "https://blog.naver.com/81bcjdh15/224512186494",
+          "https://newsteacher.chosun.com/site/data/html_dir/2026/06/28/2026062802166.html"
+        ]
+      },
+      {
+        "model": "네이버 AI탭",
+        "first": "루브르 박물관",
+        "other": [
+          "바티칸 미술관",
+          "국립중앙박물관",
+          "대영박물관"
+        ],
+        "urls": [
+          "https://www.getyourguide.com/ko-kr/explorer/travel-inspiration/best-museums-in-the-world/",
+          "https://blog.naver.com/81bcjdh15/224512186494",
+          "https://n.news.naver.com/mnews/article/003/0014386345?sid=103",
+          "https://n.news.naver.com/mnews/article/662/0000110870?sid=102"
+        ]
+      }
+    ],
+    "rates": [
+      {
+        "name": "루브르 박물관",
+        "mentions": 24,
+        "trials": 24
+      },
+      {
+        "name": "대영박물관",
+        "mentions": 20,
+        "trials": 24
+      },
+      {
+        "name": "바티칸 미술관",
+        "mentions": 20,
+        "trials": 24
+      },
+      {
+        "name": "메트로폴리탄 미술관",
+        "mentions": 19,
+        "trials": 24
+      },
+      {
+        "name": "국립중앙박물관",
+        "mentions": 18,
+        "trials": 24
+      },
+      {
+        "name": "에르미타주 박물관",
+        "mentions": 8,
+        "trials": 24
+      },
+      {
+        "name": "이집트 대박물관",
+        "mentions": 6,
+        "trials": 24
+      },
+      {
+        "name": "프라도 미술관",
+        "mentions": 6,
+        "trials": 24
+      },
+      {
+        "name": "에르미타주 미술관",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "우피치 미술관",
+        "mentions": 5,
+        "trials": 24
+      },
+      {
+        "name": "국립인류학박물관",
+        "mentions": 4,
+        "trials": 24
+      },
+      {
+        "name": "루이지애나 현대미술관",
+        "mentions": 3,
+        "trials": 24
+      },
+      {
+        "name": "국립고궁박물원 (장소)",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "런던 자연사박물관",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "레이크스 미술관",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "미국 자연사박물관",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "오르세 미술관",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "테이트 모던",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "MoMA",
+        "mentions": 2,
+        "trials": 24
+      },
+      {
+        "name": "도쿄 국립박물관",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "미술사박물관",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "빅토리아 앨버트 박물관",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "오클라호마시티 국립추모박물관",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "자연사박물관 (런던)",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "전차 박물관",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "클리블랜드 미술관",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "탱크 박물관",
+        "mentions": 1,
+        "trials": 24
+      },
+      {
+        "name": "국립 명예 훈장 박물관",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "로스트 슈테틀 박물관",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "몬 타카나와",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "선전 과학기술 박물관",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "쉬에레이 향수 박물관",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "아크로폴리스 박물관",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "이슬람 문명 센터",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "자이드 국립 박물관",
+        "mentions": 0,
+        "trials": 24
+      },
+      {
+        "name": "MoPA",
+        "mentions": 0,
+        "trials": 24
+      }
+    ]
+  }
+]
